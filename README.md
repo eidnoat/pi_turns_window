@@ -67,9 +67,9 @@ pi install npm:pi-turns-window
 From GitHub / a local clone:
 
 ```bash
-pi install git:github.com/eidnoat/pi_turns
-pi install git:github.com/eidnoat/pi_turns@v0.0.1
-pi install ./pi_turns
+pi install git:github.com/eidnoat/pi_turns_window
+pi install git:github.com/eidnoat/pi_turns_window@v0.0.1
+pi install ./pi_turns_window
 ```
 
 Or load the extension for one invocation without adding it to settings:
@@ -197,7 +197,7 @@ ok 3 tests
 ## Layout
 
 ```text
-pi_turns/
+pi_turns_window/
 ├── package.json                 # pi package manifest (pi.extensions → extensions/turns/index.ts)
 ├── tsconfig.json
 ├── extensions/

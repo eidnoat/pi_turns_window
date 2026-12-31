@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.0.2
+
+- Renamed the GitHub repository from `pi_turns` to `pi_turns_window` and updated repository/homepage/bugs URLs plus install instructions.
+- No functional changes.
+
 ## 0.0.1
 
 - Initial standalone release of `pi-turns-window`, extracted from `private_pi`:
