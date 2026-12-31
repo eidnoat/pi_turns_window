@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.0.3
+
+- Published to npm as `pi-turns-window` (eligible for the Pi package gallery via the `pi-package` keyword).
+- Finalized README install instructions (npm install is now the primary path).
+
 ## 0.0.2
 
 - Renamed the GitHub repository from `pi_turns` to `pi_turns_window` and updated repository/homepage/bugs URLs plus install instructions.

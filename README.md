@@ -58,7 +58,7 @@ Viewer with collapsed thinking / tool blocks:
 
 ## Install
 
-From npm (after publishing):
+From npm:
 
 ```bash
 pi install npm:pi-turns-window

@@ -1,6 +1,6 @@
 {
   "name": "pi-turns-window",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "type": "module",
   "description": "Read-only /turns overlay window for Pi: browse this session's turns, search, star, view Markdown, and expand collapsed thinking / tool call blocks.",
   "keywords": [
